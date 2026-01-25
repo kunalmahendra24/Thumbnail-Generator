@@ -1,0 +1,42 @@
+<svg
+  width="340"
+  height="90"
+  viewBox="0 0 340 90"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <!-- Background -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#140012" />
+      <stop offset="100%" stop-color="#000000" />
+    </linearGradient>
+
+    <!-- Pink gradient like Next.js site -->
+    <linearGradient id="pinkGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff4fd8" />
+      <stop offset="100%" stop-color="#ff2fa4" />
+    </linearGradient>
+  </defs>
+
+  <rect width="340" height="90" rx="16" fill="url(#bgGrad)" />
+
+  <!-- Thumb icon -->
+  <path
+    d="M52 20c7 0 12 6 12 13v18c0 10-7 18-18 18h-10c-7 0-13-6-13-13V32c0-7 6-12 13-12h16z"
+    fill="url(#pinkGrad)"
+  />
+
+  <!-- Text -->
+  <text
+    x="95"
+    y="58"
+    font-family="Inter, Poppins, Arial, sans-serif"
+    font-size="36"
+    font-weight="700"
+    fill="#ffffff"
+    letter-spacing="0.5"
+  >
+    Thumb<tspan fill="url(#pinkGrad)">Craft</tspan>
+  </text>
+</svg>
+

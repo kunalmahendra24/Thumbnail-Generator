@@ -1,0 +1,28 @@
+<svg
+  width="320"
+  height="80"
+  viewBox="0 0 320 80"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <!-- Background (optional, remove if not needed) -->
+  <rect width="320" height="80" rx="14" fill="#0F172A" />
+
+  <!-- Icon (Thumb-like abstract mark) -->
+  <path
+    d="M45 18c6 0 10 5 10 11v16c0 8-6 14-14 14h-8c-6 0-11-5-11-11V30c0-6 5-12 12-12h11z"
+    fill="#38BDF8"
+  />
+
+  <!-- Text -->
+  <text
+    x="90"
+    y="52"
+    font-family="Poppins, Inter, Arial, sans-serif"
+    font-size="34"
+    font-weight="600"
+    fill="#E5E7EB"
+    letter-spacing="0.5"
+  >
+    Thumb<tspan fill="#38BDF8">Craft</tspan>
+  </text>
+</svg>
